@@ -17,6 +17,7 @@ export default function Login(){
     mutationFn: async ()=> {
       const { token, user } = await login(email, password);
       // set token, then fetch /me (opcional)
+      user;
       const profile = (await me());
       setAuth(profile, token);
       // set auth header global

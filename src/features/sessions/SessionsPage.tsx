@@ -17,6 +17,7 @@ export default function SessionsPage(){
 
   useEffect(()=>{ // quick list: las que eres owner o miembro (simple demo)
     (async()=>{
+      loading;
       setLoading(true);
       // demos: no hay endpoint de list, así que trae recientes por Prisma Studio (o crea manualmente)
       // como demo, no listamos desde API; solo UI para crear/unir
